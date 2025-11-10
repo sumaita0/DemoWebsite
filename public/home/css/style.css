@@ -1,0 +1,174 @@
+/* ------------------------ */
+/* Topbar */
+/* ------------------------ */
+.topbar.bg-maroon {
+    background-color: #800000 !important; /* maroon */
+    color: #fff;
+}
+
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.topbar a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------ */
+/* Navbar */
+/* ------------------------ */
+.navbar {
+    padding: 0.8rem 1rem;
+}
+
+.navbar .nav-link {
+    font-weight: 600;
+    color: #333;
+}
+
+.navbar .nav-link:hover {
+    color: #007bff;
+}
+
+/* ------------------------ */
+/* Hero Section */
+/* ------------------------ */
+#hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+    background-position: center center;
+    margin-top: 0;
+}
+
+#hero h1, #hero p {
+    color: #fff;
+}
+
+#hero .container {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px 30px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 800px;
+}
+
+/* Search form in hero */
+#hero form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#hero form input {
+    flex-grow: 1;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* ------------------------ */
+/* Sections */
+/* ------------------------ */
+section {
+    padding: 60px 0;
+}
+
+/* Services Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Promotions & Features */
+#promotions ul,
+#services-offered ul,
+#contact-support ul {
+    list-style: none;
+    padding: 0;
+}
+
+#promotions li,
+#services-offered li,
+#contact-support li {
+    padding: 5px 0;
+}
+
+/* Company Info */
+#company-info a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+#company-info a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------ */
+/* Responsive Design */
+/* ------------------------ */
+@media (max-width: 768px) {
+    #hero .container {
+        padding: 30px 20px;
+    }
+
+    #hero form {
+        flex-direction: column;
+    }
+
+    #hero form input {
+        margin-bottom: 10px;
+    }
+
+    .topbar .container {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .navbar .nav-link {
+        padding: 0.5rem 0;
+    }
+}
+
+@media (max-width: 576px) {
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+}
